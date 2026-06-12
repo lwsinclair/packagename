@@ -1,0 +1,26 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT i94cntyl defined (13 ranges).
+NOTE: FORMAT $i94prtl defined (10 ranges).
+NOTE: FORMAT i94model defined (4 ranges).
+NOTE: FORMAT i94addrl defined (11 ranges).
+NOTE: DATA i94_sample
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote i94_sample (9 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=i94_sample
+
+NOTE: PROC PRINT completed: 9 observations printed, 4 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mode_label.spec.json
+NOTE: PROC FREQ statement used.
+

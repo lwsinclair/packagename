@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-06-12T10:58:41.574789Z",
+  "_captured_run_id": "r_019ebb7afe6e73a3bdef074fcc3d94db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: FORMAT i94cntyl defined (13 ranges).",
+    "NOTE: FORMAT $i94prtl defined (10 ranges).",
+    "NOTE: FORMAT i94model defined (4 ranges).",
+    "NOTE: FORMAT i94addrl defined (11 ranges).",
+    "NOTE: DATA i94_sample"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

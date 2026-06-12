@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_i94_format_definitions",
+  "source_file": "format/format.sas",
+  "source_blob_sha": "941739135fc6f60df3e33427934344a358c07a49",
+  "source_commit": "0015d1adca060744fa43de18f1437a1dbde16439",
+  "tier": "real_data",
+  "notes": "PROC FORMAT block defining I94 immigration lookup formats (country codes, US ports of entry, transport modes, state codes). Removed invalid Java-style 'package' declaration; replaced external libname pointing to i94_apr16_sub.sas7bdat with default WORK catalog. Added small inline DATALINES sample to exercise all four format definitions via PUT() calls, then PROC PRINT and PROC FREQ."
+}
